@@ -1,0 +1,9 @@
+[
+  {"event_id": "PLANT-001", "site_id": "DESAL-01", "timestamp": "2025-11-22T08:34:00Z", "type": "pump_flow", "value": 45.2, "unit": "m3/h", "description": "Critical low flow"},
+  {"event_id": "PLANT-002", "site_id": "DESAL-01", "timestamp": "2025-11-22T09:15:00Z", "type": "pump_flow", "value": 280.0, "unit": "m3/h", "description": "Critical high flow"},
+  {"event_id": "CHEM-001", "site_id": "DESAL-01", "timestamp": "2025-11-22T10:20:00Z", "type": "chlorine_ppm", "value": 0.3, "unit": "ppm", "description": "Dangerously low chlorine"},
+  {"event_id": "CHEM-002", "site_id": "DESAL-01", "timestamp": "2025-11-22T11:45:00Z", "type": "chlorine_ppm", "value": 2.8, "unit": "ppm", "description": "High chlorine – corrosion risk"},
+  {"event_id": "NOC-001", "site_id": "DESAL-01", "timestamp": "2025-11-22T08:35:10Z", "type": "uplink_loss", "description": "Primary fiber uplink down – site offline", "severity": "critical"},
+  {"event_id": "NOC-002", "site_id": "DESAL-01", "timestamp": "2025-11-22T10:21:00Z", "type": "uplink_loss", "description": "Secondary link degraded", "severity": "major"},
+  {"event_id": "PLANT-003", "site_id": "DESAL-01", "timestamp": "2025-11-22T13:00:00Z", "type": "energy_imbalance", "value": 35, "unit": "%", "description": "35% power imbalance"}
+]

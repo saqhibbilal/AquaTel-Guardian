@@ -1,0 +1,4 @@
+[
+  {"tech_id": "T01", "name": "Ali Khan", "skills": ["pump", "network"], "shift": "day", "phone": "+91-98xxxxxxxx"},
+  {"tech_id": "T02", "name": "Maya Singh", "skills": ["chemistry", "electrical"], "shift": "night", "phone": "+91-98xxxxxxxx"}
+]
